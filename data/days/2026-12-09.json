@@ -1,0 +1,102 @@
+{
+  "date_label": "2026. 12. 9",
+  "weekday": "수",
+  "news": [
+    {
+      "title_kr": "Daemonless.io: 160개 이상의 네이티브 FreeBSD OCI 컨테이너",
+      "source": "Hacker News",
+      "url": "https://daemonless.io/",
+      "blurb_kr": "데몬 없이 FreeBSD 환경에서 직접 실행 가능한 160개 이상의 네이티브 OCI 컨테이너 프로젝트를 소개합니다.",
+      "content": []
+    },
+    {
+      "title_kr": "네트워크 스위치 ASIC 칩 설계하기",
+      "source": "Hacker News",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "blurb_kr": "맞춤형 네트워크 스위치용 주문형 반도체(ASIC) 칩을 설계하고 구현하는 과정을 다룬 프로젝트입니다.",
+      "content": [
+        {
+          "t": "p",
+          "text": "오픈소스 네트워킹 장비와 라우터 제작을 목표로, 기존의 3포트 스위치를 확장하여 자체적인 풀 커스텀 네트워킹 스위치 ASIC 칩 제작에 도전했습니다."
+        },
+        {
+          "t": "p",
+          "text": "wafer.space와 GlobalFoundries 180nm 공정을 활용하여 단 96시간 만에 전체 칩 디자인을 설계하고 테이프아웃을 진행했습니다."
+        },
+        {
+          "t": "p",
+          "text": "칩 아키텍처 측면에서 I/O 핀 구조, 패드링, 전력 공급, 클럭 및 리셋 신호를 직접 제어하며 하드웨어 설계의 다양한 물리적 제약들을 해결했습니다."
+        },
+        {
+          "t": "p",
+          "text": "스위치 내부 포트를 4개로 확장하고, 우주 멸망 시점까지 카운트하며 이더넷으로 브로드캐스트하는 독특한 비콘 프로젝트도 병렬로 함께 통합했습니다."
+        }
+      ]
+    },
+    {
+      "title_kr": "클라우드플레어 CLI(cf) 1.0 정식 출시",
+      "source": "Hacker News",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "blurb_kr": "클라우드플레어 서비스를 터미널에서 직접 관리할 수 있는 공식 CLI 도구 1.0 버전이 정식 출시되었습니다.",
+      "content": [
+        {
+          "t": "p",
+          "text": "Cloudflare CLI (cf) 1.0 버전이 공식 출시(GA)되었습니다. cf는 신규 및 기존 모든 Cloudflare 프로젝트에서 권장되는 기본 CLI입니다."
+        },
+        {
+          "t": "h",
+          "text": "사람과 코딩 에이전트를 위한 통합 CLI"
+        },
+        {
+          "t": "p",
+          "text": "cf CLI를 사용하면 개발자와 AI 에이전트가 단일 일관된 인터페이스를 통해 Cloudflare 플랫폼 전체를 활용할 수 있습니다. Cloudflare API 스키마에서 직접 생성된 2,900개 이상의 명령어를 제공합니다."
+        },
+        {
+          "t": "h",
+          "text": "cloudflare.config.ts를 통한 타입 안전 설정"
+        },
+        {
+          "t": "p",
+          "text": "기존 wrangler.jsonc나 wrangler.toml에서 cloudflare.config.ts로 전환하여 편집기와 에이전트 모두에서 타입 검증과 자동 완성 기능을 누릴 수 있습니다."
+        },
+        {
+          "t": "h",
+          "text": "Vite와 빌드 아티팩트 v1을 활용한 빌드 및 배포"
+        },
+        {
+          "t": "p",
+          "text": "cf는 프로젝트 생성, 로컬 개발, 빌드, 배포를 원활하게 연결하며, Cloudflare Vite 플러그인 2.0과 롤다운(Rolldown) 번들러를 기본 지원합니다."
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "category": "소프트웨어공학",
+    "question": "시스템 성능 개선이나 보안 패치 등의 이유로 소스 코드의 외부 동작은 변경하지 않고 내부 구조를 수정하여 가독성을 높이고 유지보수성을 향상시키는 활동을 무엇이라고 하는가?",
+    "options": [
+      "리팩토링 (Refactoring)",
+      "디버깅 (Debugging)",
+      "프로파일링 (Profiling)",
+      "컴파일 (Compile)"
+    ],
+    "answer": 0,
+    "explain_kr": "리팩토링은 프로그램의 기능(외부 동작)은 그대로 유지한 채 코드의 구조를 재조정하여 가독성을 높이고 기술 부채를 줄이는 작업이다. 디버깅은 오류를 찾아 수정하는 과정이며, 컴파일은 소스 코드를 기계어로 번역하는 과정이다."
+  },
+  "terms": [
+    {
+      "term": "스프린트",
+      "kind": "기획",
+      "meaning_kr": "애자일 개발 방식에서 정해진 짧은 기간 동안 집중적으로 제품을 개발하고 검증하는 반복 주기이다."
+    },
+    {
+      "term": "인덱스",
+      "kind": "개발",
+      "meaning_kr": "데이터베이스 테이블의 검색 속도를 향상시키기 위해 별도로 생성하는 자료 구조이다."
+    },
+    {
+      "term": "백로그",
+      "kind": "기획",
+      "meaning_kr": "제품 개발을 위해 우선순위가 매겨진 요구사항이나 기능 목록이다."
+    }
+  ]
+}
